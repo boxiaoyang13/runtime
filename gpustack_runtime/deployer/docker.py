@@ -561,7 +561,7 @@ class DockerDeployer(EndoscopicDeployer):
             "name": container_name,
             "restart_policy": {"Name": "no"},
             "network_mode": "bridge",
-            "ipc_mode": "shareable",
+            "ipc_mode": "host",
             "oom_score_adj": -998,
             "privileged": privileged,
             "security_opt": security_opt,
